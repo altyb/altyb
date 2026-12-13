@@ -24,6 +24,8 @@ jobs:
           repository: metawka/expressive-profile
           ref: v1
           path: .ep
+      - name: Blue calendar
+        run: sed -i 's/S=\[P,d1(P,n.primary,.4),d1(P,n.primary,.65),d1(P,n.primary,.85),n.primary\]/S=[P,d1(P,"#2f6bff",.35),d1(P,"#2f6bff",.6),d1(P,"#2f6bff",.85),"#2f6bff"]/' .ep/action/render.mjs && grep -q '#2f6bff' .ep/action/render.mjs
       - name: Render
         run: node .ep/action/render.mjs
         env:
