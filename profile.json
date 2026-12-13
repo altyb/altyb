@@ -3,21 +3,22 @@
   "login": "altyb",
   "seed": "#1E3FFF",
   "seedFromAvatar": false,
-  "scheme": "tonalSpot",
+  "scheme": "expressive",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
-    "socials",
+    "buttons",
     "about",
     "stack",
     "projects",
     "stats",
     "streak",
-    "wave",
-    "buttons"
+    "wave"
   ],
-  "hidden": [],
+  "hidden": [
+    "socials"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Altayeb",
@@ -57,6 +58,10 @@
       {
         "icon": "dns",
         "label": "Behind the scenes: multi-tenant backends, safe payments, queues, rollbacks"
+      },
+      {
+        "icon": "star",
+        "label": "Selected work: Manhaj, 1AR, Durj · altayeb.dev/work"
       }
     ]
   },
@@ -214,34 +219,34 @@
   "buttons": {
     "items": [
       {
-        "icon": "school",
-        "label": "Manhaj · school system",
-        "url": "https://altayeb.dev/work/manhaj/",
-        "style": "tonal"
-      },
-      {
-        "icon": "storefront",
-        "label": "1AR · merchant platform",
-        "url": "https://altayeb.dev/work/1ar-platform/",
-        "style": "tonal"
-      },
-      {
-        "icon": "point_of_sale",
-        "label": "Durj · offline POS",
-        "url": "https://altayeb.dev/work/durj/",
-        "style": "tonal"
+        "icon": "mail",
+        "label": "Email",
+        "url": "mailto:hello@altayeb.dev",
+        "style": "filled"
       },
       {
         "icon": "language",
         "label": "altayeb.dev",
         "url": "https://altayeb.dev",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:whatsapp",
+        "label": "WhatsApp",
+        "url": "https://wa.me/249903829831",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:linkedin",
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/altyb",
         "style": "filled"
       },
       {
         "icon": "description",
-        "label": "CV (PDF)",
+        "label": "CV",
         "url": "https://altayeb.dev/altayeb-cv.pdf",
-        "style": "filled"
+        "style": "tonal"
       }
     ]
   }
