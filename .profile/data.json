@@ -1,125 +1,121 @@
 {
- "key": "2a500339",
+ "key": "cccb3994",
  "stars": 1,
- "contributions": 6934,
+ "contributions": 0,
  "repos": 7,
  "followers": 0,
  "languages": [
   [
+   "Kotlin",
+   1332851
+  ],
+  [
    "TypeScript",
-   18340330
-  ],
-  [
-   "HTML",
-   18261965
-  ],
-  [
-   "Go",
-   12797600
+   214600
   ],
   [
    "Python",
-   4989119
+   119098
   ],
   [
-   "Vue",
-   4309104
+   "Astro",
+   41341
   ],
   [
-   "Rust",
-   3384794
+   "CSS",
+   31254
   ],
   [
-   "Dart",
-   2360762
+   "HTML",
+   11766
+  ],
+  [
+   "JavaScript",
+   2354
   ]
  ],
  "days": [
   [
    {
-    "c": 63,
+    "c": 0,
     "day": 29,
     "today": false
    },
    {
-    "c": 169,
+    "c": 0,
     "day": 30,
     "today": false
    },
    {
-    "c": 155,
+    "c": 0,
     "day": 1,
     "today": false
    },
    {
-    "c": 57,
+    "c": 0,
     "day": 2,
     "today": false
    },
    {
-    "c": 15,
+    "c": 0,
     "day": 3,
     "today": false
    },
    {
-    "c": 15,
+    "c": 0,
     "day": 4,
     "today": false
    },
    {
-    "c": 20,
+    "c": 0,
     "day": 5,
     "today": false
    }
   ],
   [
    {
-    "c": 15,
+    "c": 0,
     "day": 6,
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 7,
     "today": false
    },
    {
-    "c": 28,
+    "c": 0,
     "day": 8,
     "today": false
    },
    {
-    "c": 17,
+    "c": 0,
     "day": 9,
     "today": false
    },
    {
-    "c": 74,
+    "c": 0,
     "day": 10,
     "today": false
    },
    {
-    "c": 24,
+    "c": 0,
     "day": 11,
     "today": false
    },
    {
-    "c": 85,
+    "c": 0,
     "day": 12,
     "today": false
    }
   ],
   [
    {
-    "c": 10,
+    "c": 0,
     "day": 13,
     "today": true
    },
-   {
-    "c": 4,
-    "day": 14,
-    "today": false
-   },
+   null,
    null,
    null,
    null,
@@ -128,10 +124,26 @@
   ]
  ],
  "streak": {
-  "current": 15,
-  "longest": 29
+  "current": 0,
+  "longest": 0
  },
- "pins": [
+ "pins": [],
+ "all": [
+  {
+   "name": "zafaran",
+   "url": "https://github.com/altyb/zafaran",
+   "text": "Bilingual Arabic/English restaurant landing page — Astro, Tailwind, static, no backend.",
+   "fork": false,
+   "stars": 0,
+   "language": "Astro",
+   "topics": [
+    "landing-page",
+    "react",
+    "restaurant",
+    "typescript",
+    "vite"
+   ]
+  },
   {
    "name": "shoebill",
    "url": "https://github.com/altyb/shoebill",
@@ -150,6 +162,23 @@
     "privacy",
     "subtitles",
     "vault"
+   ]
+  },
+  {
+   "name": "hudhud",
+   "url": "https://github.com/altyb/hudhud",
+   "text": "A small, private Android keyboard for English and Arabic, with glide typing. No internet permission.",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "arabic",
+    "ime",
+    "keyboard",
+    "kotlin",
+    "open-source",
+    "privacy"
    ]
   },
   {
@@ -171,45 +200,6 @@
    ]
   },
   {
-   "name": "hudhud",
-   "url": "https://github.com/altyb/hudhud",
-   "text": "A small, private Android keyboard for English and Arabic, with glide typing. No internet permission.",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "arabic",
-    "ime",
-    "keyboard",
-    "kotlin",
-    "open-source",
-    "privacy"
-   ]
-  }
- ],
- "all": [
-  {
-   "name": "shoebill",
-   "url": "https://github.com/altyb/shoebill",
-   "text": "Private video player for Android on mpv, with an encrypted vault. No ads, no tracking.",
-   "fork": false,
-   "stars": 1,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "arabic",
-    "encryption",
-    "jetpack-compose",
-    "kotlin",
-    "libmpv",
-    "mpv",
-    "privacy",
-    "subtitles",
-    "vault"
-   ]
-  },
-  {
    "name": "fdroid",
    "url": "https://github.com/altyb/fdroid",
    "text": "F-Droid repo for Shoebill and Hudhud Keyboard",
@@ -221,23 +211,6 @@
     "apk",
     "fdroid",
     "f-droid-repository"
-   ]
-  },
-  {
-   "name": "hudhud",
-   "url": "https://github.com/altyb/hudhud",
-   "text": "A small, private Android keyboard for English and Arabic, with glide typing. No internet permission.",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "arabic",
-    "ime",
-    "keyboard",
-    "kotlin",
-    "open-source",
-    "privacy"
    ]
   },
   {
@@ -264,39 +237,6 @@
    "topics": [
     "github-profile",
     "profile-readme"
-   ]
-  },
-  {
-   "name": "zafaran",
-   "url": "https://github.com/altyb/zafaran",
-   "text": "Bilingual Arabic/English restaurant landing page — Astro, Tailwind, static, no backend.",
-   "fork": false,
-   "stars": 0,
-   "language": "Astro",
-   "topics": [
-    "landing-page",
-    "react",
-    "restaurant",
-    "typescript",
-    "vite"
-   ]
-  },
-  {
-   "name": "FilmBox",
-   "url": "https://github.com/altyb/FilmBox",
-   "text": "Film and series discovery on the TMDB API — bilingual, shareable filtered views, one request per title.",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": [
-    "i18n",
-    "movies",
-    "react",
-    "rtl",
-    "tanstack-query",
-    "tmdb-api",
-    "typescript",
-    "vite"
    ]
   }
  ]
