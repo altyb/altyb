@@ -6,63 +6,166 @@
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
-  "order": ["hero", "socials", "about", "stack", "projects", "stats", "streak", "wave", "buttons"],
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Altayeb",
-    "subtitle": "Full-stack developer.\nIdea to live, then I keep it running.",
+    "subtitle": "Websites, apps and systems.\nIdea to launch, and after.",
     "typing": true,
     "avatarShape": "sunny",
     "chips": [
-      { "icon": "brand:go", "label": "Go" },
-      { "icon": "brand:typescript", "label": "TypeScript" },
-      { "icon": "brand:flutter", "label": "Flutter" }
+      {
+        "icon": "brand:go",
+        "label": "Go"
+      },
+      {
+        "icon": "brand:rust",
+        "label": "Rust"
+      },
+      {
+        "icon": "brand:flutter",
+        "label": "Flutter"
+      }
     ]
   },
   "about": {
     "title": "About me",
     "items": [
-      { "icon": "shopping_cart", "label": "Commerce: storefronts, checkout, admin panels and the money flows behind them" },
-      { "icon": "dashboard", "label": "Web apps: dashboards, booking, inventory, roles that hold as a team grows" },
-      { "icon": "smartphone", "label": "Mobile: Flutter and native Android, offline-first, signed store releases" },
-      { "icon": "dns", "label": "Behind the scenes: multi-tenant backends, safe payments, queues, rollbacks" }
+      {
+        "icon": "shopping_cart",
+        "label": "Commerce: storefronts, checkout, admin panels and the money flows behind them"
+      },
+      {
+        "icon": "dashboard",
+        "label": "Web apps: dashboards, booking, inventory, roles that hold as a team grows"
+      },
+      {
+        "icon": "smartphone",
+        "label": "Mobile: Flutter and native Android, offline-first, signed store releases"
+      },
+      {
+        "icon": "dns",
+        "label": "Behind the scenes: multi-tenant backends, safe payments, queues, rollbacks"
+      }
     ]
   },
   "stack": {
     "title": "Tech stack",
     "groups": [
-      { "title": "Backend", "items": [
-        { "icon": "brand:go", "label": "Go" },
-        { "icon": "brand:nestjs", "label": "NestJS" },
-        { "icon": "brand:postgresql", "label": "PostgreSQL" },
-        { "icon": "brand:redis", "label": "Redis" }
-      ]},
-      { "title": "Front end", "items": [
-        { "icon": "brand:nuxtdotjs", "label": "Nuxt" },
-        { "icon": "brand:react", "label": "React" },
-        { "icon": "brand:astro", "label": "Astro" },
-        { "icon": "brand:tailwindcss", "label": "Tailwind" }
-      ]},
-      { "title": "Mobile", "items": [
-        { "icon": "brand:flutter", "label": "Flutter" },
-        { "icon": "brand:kotlin", "label": "Kotlin" }
-      ]},
-      { "title": "Ops", "items": [
-        { "icon": "brand:cloudflare", "label": "Cloudflare" },
-        { "icon": "brand:linux", "label": "Linux VPS" },
-        { "icon": "brand:git", "label": "Git" }
-      ]}
+      {
+        "title": "Backend",
+        "items": [
+          {
+            "icon": "brand:go",
+            "label": "Go"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:nestjs",
+            "label": "NestJS"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:redis",
+            "label": "Redis"
+          }
+        ]
+      },
+      {
+        "title": "Front end",
+        "items": [
+          {
+            "icon": "brand:nuxtdotjs",
+            "label": "Nuxt"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:astro",
+            "label": "Astro"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Tailwind"
+          }
+        ]
+      },
+      {
+        "title": "Mobile",
+        "items": [
+          {
+            "icon": "brand:flutter",
+            "label": "Flutter"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          }
+        ]
+      },
+      {
+        "title": "Ops",
+        "items": [
+          {
+            "icon": "brand:cloudflare",
+            "label": "Cloudflare"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux VPS"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          }
+        ]
+      }
     ]
   },
   "projects": {
     "source": "manual",
-    "repos": ["shoebill", "hudhud", "FilmBox", "zafaran"],
+    "repos": [
+      "shoebill",
+      "hudhud",
+      "FilmBox",
+      "zafaran"
+    ],
     "overrides": {
-      "shoebill": { "icon": "play_circle", "shape": "soft" },
-      "hudhud": { "icon": "keyboard", "shape": "soft" },
-      "FilmBox": { "icon": "movie", "shape": "soft" },
-      "zafaran": { "icon": "restaurant", "shape": "soft" }
+      "shoebill": {
+        "icon": "play_circle",
+        "shape": "soft"
+      },
+      "hudhud": {
+        "icon": "keyboard",
+        "shape": "soft"
+      },
+      "FilmBox": {
+        "icon": "movie",
+        "shape": "soft"
+      },
+      "zafaran": {
+        "icon": "restaurant",
+        "shape": "soft"
+      }
     },
     "empty": "No description yet.",
     "fork": "Fork"
@@ -78,19 +181,68 @@
     "languages": "Languages across my repositories",
     "showLanguages": true
   },
-  "streak": { "title": "Streak", "current": "Current streak", "longest": "Longest this year", "days": "days" },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
   "socials": {
     "items": [
-      { "icon": "brand:linkedin", "url": "https://linkedin.com/in/altyb" },
-      { "icon": "brand:x", "url": "https://twitter.com/altayeb___" },
-      { "icon": "mail", "url": "mailto:altybanony@gmail.com" }
+      {
+        "icon": "brand:linkedin",
+        "url": "https://linkedin.com/in/altyb"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://twitter.com/altayeb___"
+      },
+      {
+        "icon": "brand:whatsapp",
+        "url": "https://wa.me/249903829831"
+      },
+      {
+        "icon": "mail",
+        "url": "mailto:hello@altayeb.dev"
+      }
     ],
-    "variant": "chip", "fill": "tonal", "card": true, "shape": "soft"
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true,
+    "shape": "soft"
   },
   "buttons": {
     "items": [
-      { "icon": "language", "label": "altayeb.dev", "url": "https://altayeb.dev", "style": "filled" },
-      { "icon": "book_2", "label": "All repositories", "url": "https://github.com/altyb?tab=repositories", "style": "tonal" }
+      {
+        "icon": "school",
+        "label": "Manhaj · school system",
+        "url": "https://altayeb.dev/work/manhaj/",
+        "style": "tonal"
+      },
+      {
+        "icon": "storefront",
+        "label": "1AR · merchant platform",
+        "url": "https://altayeb.dev/work/1ar-platform/",
+        "style": "tonal"
+      },
+      {
+        "icon": "point_of_sale",
+        "label": "Durj · offline POS",
+        "url": "https://altayeb.dev/work/durj/",
+        "style": "tonal"
+      },
+      {
+        "icon": "language",
+        "label": "altayeb.dev",
+        "url": "https://altayeb.dev",
+        "style": "filled"
+      },
+      {
+        "icon": "description",
+        "label": "CV (PDF)",
+        "url": "https://altayeb.dev/altayeb-cv.pdf",
+        "style": "filled"
+      }
     ]
   }
 }
