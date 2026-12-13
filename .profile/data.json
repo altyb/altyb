@@ -1,7 +1,7 @@
 {
- "key": "c6981c78",
+ "key": "cccb3994",
  "stars": 1,
- "contributions": 6933,
+ "contributions": 0,
  "repos": 7,
  "followers": 0,
  "languages": [
@@ -115,11 +115,7 @@
     "day": 13,
     "today": true
    },
-   {
-    "c": 3,
-    "day": 14,
-    "today": false
-   },
+   null,
    null,
    null,
    null,
