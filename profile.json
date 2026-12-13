@@ -3,7 +3,7 @@
   "login": "altyb",
   "seed": "#1E3FFF",
   "seedFromAvatar": false,
-  "scheme": "expressive",
+  "scheme": "vibrant",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -226,7 +226,7 @@
       },
       {
         "icon": "language",
-        "label": "altayeb.dev",
+        "label": "Portfolio",
         "url": "https://altayeb.dev",
         "style": "tonal"
       },
