@@ -1,8 +1,8 @@
 {
- "key": "61631696",
+ "key": "bad9e564",
  "stars": 1,
  "contributions": 0,
- "repos": 7,
+ "repos": 8,
  "followers": 0,
  "languages": [
   [
@@ -123,9 +123,13 @@
    {
     "c": 0,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -171,6 +175,15 @@
     "subtitles",
     "vault"
    ]
+  },
+  {
+   "name": "rustyfiles",
+   "url": "https://github.com/altyb/rustyfiles",
+   "text": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
   },
   {
    "name": "hudhud",
